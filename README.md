@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Nolan Albasith — Full-Stack Developer" />
+<img src="./assets/banner-v2.svg" width="100%" alt="Nolan Albasith — Full-Stack Developer" />
 
 Full-stack developer based in Salatiga, Indonesia, studying Information Technology at Universitas Kristen Satya Wacana (GPA 3.57/4.00). I build web applications with Rust and TypeScript — most recently an ERP and POS system for a local coffee shop — and I also work on security engineering: automated SOC pipelines, Linux hardening, and log analysis. Open to remote roles.
 
